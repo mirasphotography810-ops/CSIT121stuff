@@ -1,0 +1,27 @@
+body {
+background-color: pink;
+font-family: Arial;
+}
+
+h1 {
+color: brown;
+text-align: center;
+}
+
+h2 {
+color: brown;
+}
+
+nav {
+text-align: center;
+}
+
+table {
+background-color: white;
+border: 1px solid black;
+width: 80%;
+}
+
+th, td {
+border: 1px solid black;
+}
