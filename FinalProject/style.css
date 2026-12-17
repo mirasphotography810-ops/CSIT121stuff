@@ -1,0 +1,115 @@
+header img {
+width: 150px;
+height: auto;
+display: block;
+margin: 0 auto 15px;
+}
+body {
+background-color: rosybrown;
+color: brown;
+font-family: Georgia, serif;
+}
+
+header {
+background-color: pink;
+text-align: center;
+padding: 25px;
+}
+
+header img {
+width: 150px;
+height: auto;
+display: block;
+margin: 0 auto 15px;
+}
+
+h1, h2, h3 {
+color: # silver;
+}
+
+nav {
+background-color: palevioletred;
+padding: 15px;
+}
+
+nav a {
+color: white;
+margin: 10px;
+text-decoration: none;
+}
+
+a {
+color: palevioletred;
+}
+
+.button {
+background-color: rosybrown;
+color: white;
+padding: 10px 18px;
+border-radius: 20px;
+text-decoration: none;
+}
+/* Navigation layout */
+nav {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+/* Main page layout */
+main {
+max-width: 1100px;
+margin: 25px auto;
+padding: 20px;
+}
+
+/* Footer with bakery logo image */
+footer {
+background-image: url("E&M.jpg");
+background-repeat: no-repeat;
+background-position: right center;
+background-size: 75px;
+background-color: #F8E9E8;
+text-align: center;
+padding: 30px;
+color: #80636A;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+
+header {
+padding: 15px;
+}
+
+header img {
+width: 110px;
+}
+
+nav {
+flex-direction: column;
+align-items: center;
+}
+
+main {
+width: auto;
+padding: 15px;
+margin: 10px;
+}
+
+table {
+width: 100%;
+font-size: 13px;
+}
+
+img {
+max-width: 100%;
+height: auto;
+}
+
+footer {
+background-size: 50px;
+padding: 25px;
+}
+}

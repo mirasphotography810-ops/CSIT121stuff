@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E&M Sweets | Contact and Preorders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Contact E&M Sweets</h1>
+<p>We would love to hear from you!</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="survey.html">Customer Survey</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<main>
+<section>
+<h2>Preorder Information</h2>
+
+<form>
+<label for="item">What would you like to preorder?</label>
+<input type="text" id="item" name="preorder_item" required>
+
+<p>
+<label for="quantity">Quantity:</label>
+<input type="number" id="quantity" name="quantity" min="1">
+</p>
+
+<p>
+<label for="date">Requested Pickup Date:</label>
+<input type="date" id="date" name="pickup_date">
+</p>
+
+<p>
+<label for="details">Special Instructions:</label>
+<textarea id="details" name="details" rows="4" cols="35"></textarea>
+</p>
+
+<h2>Allergy Information</h2>
+
+<p>Do you have any food allergies?</p>
+
+<input type="radio" id="allergyYes" name="allergies" value="Yes">
+<label for="allergyYes">Yes</label>
+
+<input type="radio" id="allergyNo" name="allergies" value="No">
+<label for="allergyNo">No</label>
+
+<p>
+<label for="allergyDetails">Please list any allergies:</label>
+</p>
+
+<textarea id="allergyDetails" name="allergy_details" rows="4" cols="35" placeholder="Example: nuts, dairy, eggs, gluten"></textarea>
+
+<p>
+<label for="name">Your Name:</label>
+<input type="text" id="name" name="name" required>
+</p>
+
+<p>
+<label for="email">Your Email:</label>
+<input type="email" id="email" name="email" required>
+</p>
+
+<button type="submit">Submit Preorder Request</button>
+</form>
+</section>
+</main>
+</body>
+</html>
